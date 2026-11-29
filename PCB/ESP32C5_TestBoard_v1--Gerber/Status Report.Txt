@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [ESP32C5_TestBoard_v1.PrjPcb]
+   Generated File[ESP32C5_TestBoard_v1.TXT]
+   Generated File[ESP32C5_TestBoard_v1.LDP]
+   Generated File[ESP32C5_TestBoard_v1.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 15:26:00 On 2026/6/16

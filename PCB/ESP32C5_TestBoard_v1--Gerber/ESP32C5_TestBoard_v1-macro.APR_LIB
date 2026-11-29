@@ -1,0 +1,9 @@
+G04:AMPARAMS|DCode=17|XSize=2.2044mm|YSize=0.608mm|CornerRadius=0.304mm|HoleSize=0mm|Usage=FLASHONLY|Rotation=180.000|XOffset=0mm|YOffset=0mm|HoleType=Round|Shape=RoundedRectangle|*
+%AMROUNDEDRECTD17*
+21,1,2.2044,0.0000,0,0,180.0*
+21,1,1.5965,0.6080,0,0,180.0*
+1,1,0.6080,-0.7982,0.0000*
+1,1,0.6080,0.7982,0.0000*
+1,1,0.6080,0.7982,0.0000*
+1,1,0.6080,-0.7982,0.0000*
+%

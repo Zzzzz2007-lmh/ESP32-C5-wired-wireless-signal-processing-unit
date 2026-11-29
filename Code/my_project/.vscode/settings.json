@@ -1,0 +1,19 @@
+{
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32c5"
+  },
+  "idf.currentSetup": "C:\\esp\\v5.5.4\\esp-idf",
+  "idf.openOcdConfigs": [
+    "board/esp32c5-builtin.cfg"
+  ],
+  "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\86136\\Downloads\\ESP32C5_TestBoard\\ESP32C5_TestBoard\\software\\my_project\\build"
+  ],
+  "C_Cpp.default.compilerPath": "C:/Espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin/clang.exe",
+  "idf.portWin": "COM10",
+  "idf.flashType": "UART",
+  "idf.monitorPort": "COM10"
+}

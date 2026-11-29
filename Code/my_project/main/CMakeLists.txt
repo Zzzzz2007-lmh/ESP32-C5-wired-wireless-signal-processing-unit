@@ -1,0 +1,13 @@
+idf_component_register(
+    SRCS 
+        "my_project.c"
+        "sma.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        esp_driver_gpio
+        esp_driver_uart
+        esp_driver_twai
+    PRIV_REQUIRES
+        ieee802154
+)
